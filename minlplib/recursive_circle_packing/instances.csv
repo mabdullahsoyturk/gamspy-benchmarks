@@ -1,0 +1,3 @@
+name,url,sha256
+s*.rpa,https://raw.githubusercontent.com/mueldgog/RecursiveCirclePacking/b6a99326cc84434445c3c73acbaacfcfa0d51059/real.tar,d943f30a6debe78fbebfcde5396da830983f8b5ea50dbdc73f1d879dc86e07c4
+enum*.rpa,https://raw.githubusercontent.com/mueldgog/RecursiveCirclePacking/b6a99326cc84434445c3c73acbaacfcfa0d51059/rand.tar,0422e15b94705d31ba9a46110a65304e2bb4bf53bf8366527b3d69872225a28c

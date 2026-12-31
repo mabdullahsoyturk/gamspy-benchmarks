@@ -1,0 +1,4 @@
+name,url,sha256
+netgen-1000-*.dmx,https://commalab.di.unipi.it/files/Data/MCF/1000.tgz,e58b0d8cd10955ad8e111379a41e430d473a7683325a06793ebd9801311c3c86
+netgen-2000-*.dmx,https://commalab.di.unipi.it/files/Data/MCF/2000.tgz,7ee8acad9eb6f03ef23ff7cfc2294488ad5ed3d79be8a01bdf2baafe14e129c6
+netgen-3000-*.dmx,https://commalab.di.unipi.it/files/Data/MCF/3000.tgz,9fb50a8966869ade40d3c19594416cf1cb950432706b7db6085c28509577f7de

@@ -1,0 +1,7 @@
+process,chemical,amount
+P1,A,0.83
+P1,B,-1
+P2,B,0.95
+P2,C,-1
+P3,B,1.11
+P3,D,-1

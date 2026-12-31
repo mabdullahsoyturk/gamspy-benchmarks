@@ -1,0 +1,5 @@
+name,url,sha256
+j30*,https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j30&mode=sm&format=tgz,c18202a56588e3cdf3c1aebc5fa59d06b22ee634c74ddf554b6df6bc100044ff
+j60*,https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j60&mode=sm&format=tgz,45e5e13393bf925466f57dc3beb757e221faf107695f134cebd78fa4848d7f6f
+j90*,https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j90&mode=sm&format=tgz,8a2a89d9869e8b0e2a21451c7f646cd5a9686da0d2efab4c9806a7a824965932
+j120*,https://www.om-db.wi.tum.de/psplib/download_dataset.php?set=j120&mode=sm&format=tgz,0a87c78e36247b493b8339d1d12d486d44021416a8ed841381a10d3e988b4464

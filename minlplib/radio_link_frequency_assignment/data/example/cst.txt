@@ -1,0 +1,6 @@
+Made up for this repo. Cost of a limit that is violated, for each class:
+
+a1 = 1000
+a2 = 60
+a3 = 9
+a4 = 1

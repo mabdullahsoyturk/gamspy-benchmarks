@@ -1,0 +1,41 @@
+# Every merge request runs on any Linux runner. Only the changed models and the
+# models that import them are tested, unless shared code changed. There are no scheduled
+# pipelines.
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+
+default:
+  image: ghcr.io/astral-sh/uv:python3.15-trixie
+  tags: [linux]
+  interruptible: true
+  before_script:
+    # There is no lock file, so this installs the latest GAMSPy release.
+    - uv sync --quiet
+    - uv run gamspy --version
+
+variables:
+  GIT_DEPTH: "0"
+  UV_LINK_MODE: copy
+  UV_PYTHON_DOWNLOADS: never
+
+lint:
+  script:
+    - uv run ruff check .
+    - uv run ruff format --check .
+
+test:
+  timeout: 2h
+  script:
+    - |
+      if [ -n "$GAMSPY_LICENSE" ]; then
+        uv run gamspy install license "$GAMSPY_LICENSE" > /dev/null
+        uv run gamspy install solver baron scip --use-uv
+      else
+        echo "GAMSPY_LICENSE is not set, so tests above the demo limits are skipped."
+      fi
+    - git config --global --add safe.directory "$CI_PROJECT_DIR"
+    - uv run python ci/select_tests.py "$CI_MERGE_REQUEST_DIFF_BASE_SHA" > selected.txt
+    - cat selected.txt
+    - uv run pytest $(cat selected.txt)

@@ -1,0 +1,3 @@
+name,url,sha256
+breastcancer_processed,https://raw.githubusercontent.com/ustunb/miplib2017-slim/3d8f3c01e157de7d6d57237e36567f9667d13644/models/data/breastcancer_processed.csv,944c3e7f2bf2d309c81c5479163967d8a1798b2603e0a594cbf414f10e6564dc
+mushroom_processed,https://raw.githubusercontent.com/ustunb/miplib2017-slim/3d8f3c01e157de7d6d57237e36567f9667d13644/models/data/mushroom_processed.csv,72c9237d3b6f256d8613eee46d5e53693e93b5d40001fbeac076c60c5b170eec

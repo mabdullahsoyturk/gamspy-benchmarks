@@ -1,0 +1,15 @@
+name,url,sha256
+comp01,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp01.ctt,8427beb86e138a851a102d4cd119b02afdce062afceb05f9b9187bc18725887b
+comp02,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp02.ctt,8041ec471ac7e6e1da8bef312d8e42a48b26204af12662bf4cc2171eb6daa385
+comp03,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp03.ctt,70941b6dcdab1e7ad06e0dc95b85c1f202ef0af5130a036c9587890fcaa7073e
+comp04,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp04.ctt,cd54f1ebf98adac87ef847afef60196cca29ab890df8b23c0999a6d606798b78
+comp05,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp05.ctt,2c7f1f16c0668345caef6fc9cc9441088a67d4feb3d09a450673a40f42a99ffd
+comp06,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp06.ctt,b97ce85ad154b3a4838d3e7a6b42622381751c3eef90b423a38e71ff78935586
+comp07,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp07.ctt,547dcd5e439280a2f2d9a6fc48eec38d55689c76d5617286c932ba0509ef3d90
+comp08,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp08.ctt,85ad0702b60b29df4a306c62f2e9b330ee48679f45d8212d3bdef14744daa1e5
+comp09,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp09.ctt,8cc04847bfbbb3370aaeab806a4e4b87ceeb58dda7007d5aa57e9825389b7ea1
+comp10,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp10.ctt,c58f3077654f58c49714cbe6ede5793ddc25c46e0357162e73c26152cefc86f8
+comp11,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp11.ctt,ff1f4d56a494f59e6733770558bf0fd2ea4cf4de8df6c780c0a637fa333455d2
+comp12,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp12.ctt,051771eb6eb4861553c2b6140013010392d44e409c0695b59271f13900ffb211
+comp13,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp13.ctt,a32bfff48fd0deced4aa380baaa855f4974d06630abaed23790597f16e751de3
+comp14,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/curriculumcourse/import/comp14.ctt,4a831ed04ae6e84e93eb36719d073063dc70585fc2744e5341f1cad55ea8fbe0

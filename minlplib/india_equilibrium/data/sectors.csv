@@ -1,0 +1,7 @@
+sector,home_input_tax,imported_input_tax,consumption_tax,import_tax,home_margin,export_margin,import_margin,ownership_elasticity,value_added_elasticity,inputs_elasticity,product_elasticity,output_elasticity,export_elasticity,old_value_added_price,old_value_added,old_capital_return,old_infrastructure_price,old_consumer_price
+agriculture,0.0212,0.3134,-0.0013,0.0731,0.1448,0.16257,0,0.5,0.9,1.5,0.9,0.5,1.5,1.005,2616.0656,0.1258,1.0076,1.1483
+consumer-goods,0.0865,0.1629,0.32,0.6728,0.01368,0.5,0,0.7,0.7,1.5,1.1,0.5,1.5,1.0155,249.8925,0.232,1.1071,1.3423
+capital-goods,0.0972,0.4247,0.4,0.3781,0,0.3346,0.5,0.7,0.7,1.5,1.1,0.5,1,0.9617,303.6711,0.1001,0.7277,1.3668
+intermediate-goods,0.1212,0.279,0.4,0.7236,0,0.13017,0.0713,0.7,0.7,1.5,1.1,0.5,1.5,0.982,310.7917,0.118,0.9207,1.3761
+infrastructure,0.1268,0.8461,0,0,0.03103,0,0,0.7,0.7,1.5,1.1,0.5,0,1.05,157.2187,0.0306,1.2566,1.0977
+services,0.1056,0.6715,0,0,0,0,0,0.7,0.7,1.5,1.1,0.5,1,1.0045,1443.4865,0.0691,1.0624,1.0023

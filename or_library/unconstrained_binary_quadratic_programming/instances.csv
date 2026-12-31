@@ -1,0 +1,8 @@
+name,url,sha256
+bqp50,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/bqp50.txt,9146e2291fa37a11a10a24995a756aac514c9c6d1f9ff8e21334d4e8d4352c41
+bqp100,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/bqp100.txt,c14a98575cd00af0c416a788d7d790e51411b056f7d0a5ea0c0e4a9b0ed6499f
+bqp250,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/bqp250.txt,162d4fb1577a64f999c8e443c727e36c80740bbf3147943e8ff4ac334d4ac6da
+bqp500,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/bqp500.gz,df333be5c16352a56d39edd280e5c9e703afcbd4010301395c4a2d6abbcf0b3e
+bqp1000,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/bqp1000.gz,8abf9e49038ded02e043c673563e6b7543205d570ac52ccd3f7632775672d11a
+bqp2500,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/bqp2500.gz,c7026ad8e009a5634014205c660bb7eba50db4a790073ac917e89640a835a922
+bqpgka,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/bqpgka.gz,526652e841e05b012bb3089df65f7b919d28a33f9b993520b0b3bf4e1c90c1e1

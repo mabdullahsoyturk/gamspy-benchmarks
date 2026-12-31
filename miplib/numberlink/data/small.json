@@ -1,0 +1,33 @@
+{
+ "X": 6,
+ "Y": 6,
+ "N": 5,
+ "end_points_start_x": [
+  6,
+  1,
+  4,
+  4,
+  2
+ ],
+ "end_points_start_y": [
+  6,
+  2,
+  2,
+  6,
+  5
+ ],
+ "end_points_end_x": [
+  6,
+  2,
+  6,
+  5,
+  3
+ ],
+ "end_points_end_y": [
+  1,
+  1,
+  2,
+  4,
+  3
+ ]
+}

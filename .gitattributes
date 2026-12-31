@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Instance files are checked byte for byte against their checksums.
+**/data/** -text

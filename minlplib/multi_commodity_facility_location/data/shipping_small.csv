@@ -1,0 +1,9 @@
+factory,warehouse,customer,product-1,product-2
+factory-1,warehouse-1,customer-1,10,15
+factory-1,warehouse-1,customer-2,20,10
+factory-1,warehouse-2,customer-1,5,5
+factory-1,warehouse-2,customer-2,30,10
+factory-2,warehouse-1,customer-1,25,20
+factory-2,warehouse-1,customer-2,15,20
+factory-2,warehouse-2,customer-1,30,10
+factory-2,warehouse-2,customer-2,10,30

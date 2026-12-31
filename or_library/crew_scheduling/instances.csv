@@ -1,0 +1,11 @@
+name,url,sha256
+csp50,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp50.txt,521e2c79500f94b8583ce1f14595f0331cc2e83d40e1e49e0e66f764661963d1
+csp100,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp100.txt,1077716dd39509627259cce949441727f9f62cd5b2eac0c3446a76c95d9aeb09
+csp150,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp150.txt,d64511ade6e6504043075c6c8d7fc3dfae5e4fb86b553d82839fd01a39f56c43
+csp200,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp200.txt,1d010be7fd17b7ffdc215a8728d6eaf51299ab4f38be5cc6b9a6a99db7c48af2
+csp250,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp250.txt,57ab481062ce29877570feb6aef2ed55b194fd815fdcb72f569eca7f40739c16
+csp300,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp300.txt,84dc71eaea3e21ecae4c876ac2079aca420915e76c5b2f10aa04f992918e4401
+csp350,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp350.txt,c33a49d62043728c42db3b5888a93e1a088fde316904ba6c7648b7e89db4ccf4
+csp400,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp400.txt,4ea3311d434df29de61ecb191c296e90df249db2e9b1df4510143e9925b93514
+csp450,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp450.txt,41ae268a105ee28f0d89cad364868a1115410e539ea0aed85c0983d3b2519395
+csp500,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/csp500.txt,cece85e817ee997d3a33261aaf4df8d590ec1c86cb421ca152def40f70df0d4f

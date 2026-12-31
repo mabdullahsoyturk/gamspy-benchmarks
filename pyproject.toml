@@ -1,0 +1,38 @@
+[project]
+name = "gamspy-classic-benchmarks"
+version = "0.1.0"
+description = "Readable GAMSPy models for classic optimization benchmarks"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.15"
+dependencies = ["gamspy", "python-calamine"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# An editable install puts the repo root on the import path, so every model is
+# imported by its full name, such as or_library.set_covering.gamspy_model.
+[tool.hatch.build.targets.wheel]
+only-include = ["common"]
+dev-mode-dirs = ["."]
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib --strict-markers -ra"
+testpaths = ["tests"]
+markers = [
+    "download: needs an instance that is not committed, which pipelines never download",
+    "full_license: needs a full GAMSPy license because the instance is larger than the demo limits",
+    "global_solver: needs BARON and SCIP, which only the pipeline is licensed for",
+]
+
+[tool.ruff]
+line-length = 88
+extend-exclude = [".instances"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]

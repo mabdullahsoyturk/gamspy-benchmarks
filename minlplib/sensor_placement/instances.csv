@@ -1,0 +1,4 @@
+name,url,sha256
+*.rdr,https://commalab.di.unipi.it/files/Data/RDR/comb.tgz,f8d217b878792e0e75b24942fe225c13edec9812e680fdae4dabf154c5277ae4
+*.lat,https://commalab.di.unipi.it/files/Data/RDR/lat.tgz,3674a97ab961a18ea94272b7475e02bdd4dacf61d414ea303eb447db34b14555
+*.rdr,https://commalab.di.unipi.it/files/Data/RDR/ptn.tgz,9470bf6e20e8ab26c14864a55b93bea028705deede827ae27e780a243b45eb3b

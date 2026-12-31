@@ -1,0 +1,52 @@
+unit,kind,inlets,outlets,fixed_cost,size_cost
+hydrogen-switch,switch,1,2 3,0,0
+feed-membrane,membrane,3,5 4,43.24,49
+feed-compressor,compressor,5,6,7.155,0.815
+hydrogen-junction,junction,2 6,7,0,0
+reactor-mixer,mixer,7 43 66 72,8,0,0
+exchanger-cold,heater,8,70,0,0
+furnace,heater,70,9,0,5171.7
+reactor-switch,switch,9,10 12,0,0
+adiabatic-reactor,reactor,10,11,74.3,1.257
+isothermal-reactor,reactor,12,13,92.875,1.57125
+reactor-junction,junction,11 13,14,0,0
+reactor-valve,valve,14,15,0,0
+quench-mixer,mixer,15 20,16,0,0
+exchanger-hot,cooler,16,71,0,0
+main-cooler,cooler,71,17,0,700
+main-flash,flash,17,18 19,0,0
+liquid-splitter,splitter,19,20 21,0,0
+liquid-mixer,mixer,21 69,22,0,0
+stabilizer-switch,switch,22,23 24,0,0
+stabilizer-heater,heater,24,25,0,8000
+stabilizer-column,column,25,26 27,1.126,0.375
+stabilizer-splitter,splitter,26,28 29,0,0
+stabilizer-valve,valve,29,50,0,0
+low-flash-heater,heater,23,44,0,8000
+low-flash-valve,valve,44,45,0,0
+low-flash-cooler,cooler,45,46,0,700
+low-flash,flash,46,47 48,0,0
+low-flash-gas-valve,valve,47,49,0,0
+gas-junction,junction,49 50,51,0,0
+benzene-junction,junction,27 48,30,0,0
+benzene-column,column,30,31 32,0,1.55
+toluene-switch,switch,32,33 37,0,0
+toluene-column,column,33,34 35,3.9,1.12
+toluene-heater,heater,37,38,0,8000
+toluene-valve,valve,38,39,0,0
+toluene-flash,flash,39,40 41,0,0
+toluene-junction,junction,34 40,42,0,0
+toluene-pump,pump,42,43,0,0
+gas-splitter,splitter,18,52 58,0,0
+purge-switch,switch,52,53 54,0,0
+purge-membrane,membrane,54,56 55,43.24,49
+purge-compressor,compressor,56,57,4.866,0.887
+recycle-switch,switch,58,59 61,0,0
+recycle-compressor,compressor,59,60,7.155,0.815
+absorber-heater,heater,61,73,0,8000
+absorber-valve,valve,73,62,0,0
+absorber-mixer,mixer,51 62,63,0,0
+absorber,absorber,63 67,64 68,3,1.2
+absorber-compressor,compressor,64,65,7.155,0.815
+absorber-pump,pump,68,69,0,0
+recycle-mixer,mixer,57 60 65,72,0,0

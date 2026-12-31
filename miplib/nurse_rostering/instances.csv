@@ -1,0 +1,5 @@
+name,url,sha256
+sprint01,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/nurserostering/import/sprint01.xml,94a43575a181f1794c022c9945c82bb7035bd14f81121a63cacb7544ca13bbec
+sprint02,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/nurserostering/import/sprint02.xml,ebab2ce8196447fcdb504f38aafb5e35b575f19700c54e2056126f595b58d9f8
+sprint_late03,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/nurserostering/import/sprint_late03.xml,2963feb4044a5fc4800f2b45981f52426c666f975605e12af2681b94e17de50f
+medium04,https://raw.githubusercontent.com/kiegroup/optaplanner/8.38.0.Final/optaplanner-examples/data/nurserostering/import/medium04.xml,3ede22b5981a96a3d34890cfc340680768e0bf519a1abaa49e145c167b5eb1c0

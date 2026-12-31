@@ -1,0 +1,16 @@
+name,url,sha256
+estein1,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein1.txt,9b81c2a8b11e4524b96c42b08d2ff8042ee7d26cb2da5ecdcc8ccdad730f3815
+estein10,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein10.txt,89c49e999cf9d8654ae5f67351c0dd6d1372775ad40e6d0bb0b9c1a66289c296
+estein20,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein20.txt,8adddf39b5c499e58e24091e6b1d51ed9e45f2cb65492edcd9b4be72ae1ec64c
+estein30,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein30.txt,4d0201de33802d5988e52000439c6447dd2c0a326d6b4481373daa1a17d1e227
+estein40,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein40.txt,f2bea145fd9d9899effa26da3fe5bae6778c57dc73c176dd075854ce8c5c2564
+estein50,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein50.txt,ea09a045a2e8377b99648daa9fc00ebfd13ff0b39fc56947d646afd06f171b7e
+estein60,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein60.txt,6109e90abac859e0ad9beb13a27d5912e53fb3061bd71b6954125ab190997ac5
+estein70,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein70.txt,8ed8174909fb080bc379d909aaddc4509d15c96e918d35673a8de08406bc3d2a
+estein80,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein80.txt,1c6ee5ef250abcaa711d6d3c5ccd689b6439c76a19965dfb0c5edcdf3dc013d8
+estein90,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein90.txt,bdc82c19b9b5e45394c2611ba40ce6144d804b339e75d16831614fc10eafa3d3
+estein100,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein100.txt,4b929b64c6253463aa7e3c83d7960f1bce5f15fb698633a450801d866c793d38
+estein250,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein250.txt,be786ea066f86a8b67b4ec12774b23888afae1c2ea55f8b36612e8ae9324d14a
+estein500,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein500.txt,215d3d11db92551ad54b9f478f2cde81813f65f5f00141269fc4d96fe6977653
+estein1000,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein1000.txt,91729e022787072ed29bc3d1169f06a4e96a71992b130b4bfa08d3ab5b3188d4
+estein10000,https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/estein10000.txt,f071c774bd60fe4fe98cba39832cd12acec08de344100f969cf9ca773b40a941

@@ -1,0 +1,3 @@
+name,url,sha256
+atm_rand*.txt,https://raw.githubusercontent.com/tkralphs/DecompLib/51ccf899a23b1c4a36b9c41452b36139dc04d0cf/atm/atm_rand.tgz,4d181eaf6489b51ef1712de7fcf5c0edf2cb940788a70d297ab3527a2dcccf66
+atm_5*.dat,https://raw.githubusercontent.com/coin-or/Dip/832561bd4d0d132f0f12a2a41df95894407bdd25/Dip/data/ATM/ampl.tgz,b39948f857ff9f89c55c2599f79c8fbb826932c5b90ab9219cc1c80b2fd916d2

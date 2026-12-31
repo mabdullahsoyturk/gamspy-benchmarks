@@ -1,0 +1,11 @@
+product,price,least,most
+product_1,8,100,700
+product_2,7.5,0,800
+product_3,6.5,50,400
+product_4,6,50,400
+product_5,6.5,50,300
+product_6,5.5,50,200
+product_7,5,50,400
+product_8,5.5,50,300
+product_9,5.5,100,200
+product_10,5,40,400

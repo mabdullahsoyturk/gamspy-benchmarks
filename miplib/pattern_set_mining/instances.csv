@@ -1,0 +1,7 @@
+name,url,sha256
+anneal-k1,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/pattern-set-mining/data/anneal-k1.json,5e28faa1da5521b5913255983650b6cfe06d1a443c4c8d61dd33f45ed738357d
+audiology-k2,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/pattern-set-mining/data/audiology-k2.json,62c5465d634f371c47cd6ba7c48fff39b1fbba675c4ccd48517fa9b6abb4e1ad
+hepatitis-k2,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/pattern-set-mining/data/hepatitis-k2.json,67a15081a6090a61b5d5399bec396245d31beb9dcf0aee2c87cbf46383011b4c
+hypothyroid-k1,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/pattern-set-mining/data/hypothyroid-k1.json,b72bb6c8c52c68fe8f6dccd97097e9b336df419f89edc33be923ddf8a2394909
+mushroom-k1,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/pattern-set-mining/data/mushroom-k1.json,7e4eff96132e85c74fb0b84330dce69f26a12d4ca0dbe622043b95ccaa4f2e12
+splice-1-k1,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/pattern-set-mining/data/splice-1-k1.json,ae04f1036a2245ef6bf840e2f39568571bda688e06455d6da9e3272e56e04692

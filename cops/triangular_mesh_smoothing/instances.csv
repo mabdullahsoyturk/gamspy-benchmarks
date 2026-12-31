@@ -1,0 +1,4 @@
+name,url,sha256
+pacman,https://raw.githubusercontent.com/madsuite-org/COPSBenchmark.jl/6d5ef37f5fd5717bb90cd30857e2bafa3f77b8ce/data/triangle_pacman.jl,c26de74d749522779ddf0fde8cf67895fe593c64243e6b47603d27cf9efbc906
+deer,https://raw.githubusercontent.com/madsuite-org/COPSBenchmark.jl/6d5ef37f5fd5717bb90cd30857e2bafa3f77b8ce/data/triangle_deer.jl,502af145533a37c4532218d244238d90c38c90f12282a3e8ca3533164d43dfc0
+turtle,https://raw.githubusercontent.com/madsuite-org/COPSBenchmark.jl/6d5ef37f5fd5717bb90cd30857e2bafa3f77b8ce/data/triangle_turtle.jl,325f7ab5228004da84f255a3848fe7525a1995652e596657af40c7c2b0e172a2

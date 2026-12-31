@@ -1,0 +1,19 @@
+  3  8
+  1
+  14
+    1   0.5     2    36
+    1   0.5     1    29
+    1     2     3    43
+   2    0    2
+   3    1    5
+   3    4    4
+   5    0    1
+   4    4    5
+   5    2    5
+   4    5    0
+   3    2    0
+
+Made up for this repo.
+Line 1: products, periods. Line 2: production cost. Line 3: machine time in each period.
+Then for each product: time per unit, holding cost, setup time, setup cost.
+Then for each period: demand of each product.

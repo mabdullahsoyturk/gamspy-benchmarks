@@ -1,0 +1,7 @@
+tank,least,most,crude,amount
+S1,0,100,crude_1,20
+S2,0,100,crude_2,50
+S3,0,100,crude_3,70
+C1,0,100,crude_4,30
+C2,0,100,crude_5,50
+C3,0,100,crude_6,30

@@ -1,0 +1,10 @@
+fuel,cost,emissions,heating_value
+coal,1.5559e-06,2.21357e-7,
+oil,1.82447e-05,8.05408e-8,
+natural_gas,5.8349e-06,7.90892e-8,
+biomass,2.0303e-06,2.44307e-8,17200
+biogas,8.5388e-06,2.68216e-8,52000
+softwood,2.5332e-06,3.3482e-8,20400
+hardwood,2.8975e-06,3.3482e-8,18400
+biodiesel,3.13092e-05,5.13283e-8,40200
+bioethanol,1.44212e-05,5.8436e-8,29600

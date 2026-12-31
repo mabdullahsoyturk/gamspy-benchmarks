@@ -1,0 +1,5 @@
+good,agriculture,consumer-goods,capital-goods,intermediate-goods,infrastructure,services
+agriculture,0.0011,0.843906,0,0.027276,0,0
+consumer-goods,0.002833,0.127355,8.7e-05,0.045681,0,0
+capital-goods,0,0.000387,0.081846,0.006631,0.048316,0.00056
+intermediate-goods,0.996067,0.028352,0.918067,0.920412,0.951684,0.99944

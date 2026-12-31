@@ -1,0 +1,9 @@
+pattern,outer,middle,inner,allowed_orders
+1,O1,O1,O1,1 2 6 7
+2,O1,O1,O1,1 2 6 7
+3,O1,O1,O1,1 2 6 7
+4,K1,O2,O2,3 4 8
+5,K1,O2,O2,3 4 8
+6,K1,O2,O2,3 4 8
+7,O2,O1,O2,5 9
+8,O2,O1,O2,5 9

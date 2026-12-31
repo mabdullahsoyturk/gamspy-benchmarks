@@ -1,0 +1,4 @@
+name,url,sha256
+rectangle,https://raw.githubusercontent.com/madsuite-org/COPSBenchmark.jl/6d5ef37f5fd5717bb90cd30857e2bafa3f77b8ce/src/shapes/rectangle.jl,77262c933b3e01be66842a117816d0ed1560902d38ff43caccdfc1fa65b73ddd
+circle,https://raw.githubusercontent.com/madsuite-org/COPSBenchmark.jl/6d5ef37f5fd5717bb90cd30857e2bafa3f77b8ce/src/shapes/circle.jl,c27900adb9f8d24d391b9078af13b9eb8e9f7c17e4fd82b01f67dce839c925d7
+circle_rec,https://raw.githubusercontent.com/madsuite-org/COPSBenchmark.jl/6d5ef37f5fd5717bb90cd30857e2bafa3f77b8ce/src/shapes/circle_rec.jl,b457b1d38d4ab2734b4f7dbc715e5e8b2369bcd8172c1d8ef213c2df928e6191

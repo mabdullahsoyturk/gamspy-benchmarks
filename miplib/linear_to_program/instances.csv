@@ -1,0 +1,6 @@
+name,url,sha256
+l2p1,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/l2p/data/l2p1.json,26631ec67c4b84d1ba1d6f58eaf572a233ac396ee90ba984d76f1d3dbe50afd5
+l2p12,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/l2p/data/l2p12.json,fae78e1ca9d32c235dd86d09bbd3b5d8585345c475a74619b4cd619cb4638e25
+l2p13,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/l2p/data/l2p13.json,c45dff862a9803193fc759108b94a4e1613f750d2fad9968994138ddf8dc806c
+l2p16,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/l2p/data/l2p16.json,650408a9f4b8a5f79d530831e562306474268ba410c31605483e0088bd1b4790
+l2p2,https://raw.githubusercontent.com/MiniZinc/minizinc-benchmarks/3f5398f987dd38dcf21457c10b747d44b8b9ac08/problems/l2p/data/l2p2.json,ca1f246550fdd77e5cfa6c40b441386cdb4870e0156c10c680535b255a2504d3
